@@ -41,11 +41,18 @@ width: 150px; /*change to percentage*/
 height: auto;
 }
 
-.image_correction{
+.image_correction
+{
+    background: url("rushes/sunset.png") center / cover no-repeat;
     display: block;
     width: 100%;
     height: auto;
     opacity: 40%; 
+}
+
+.section_pic
+{
+    margin-bottom: 15px;
 }
 /*For sections*/
 /*For containers*/
