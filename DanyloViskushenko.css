@@ -10,30 +10,42 @@ body {
     margin: 2%;
 }
 
-.desktopheader_center
+#desktopheader_center
 {
     display: flex;
     justify-content: center;
     align-items: center;
 }
-.desktopheader_left
+#desktopheader_left
 {
     display: flex;
     justify-content: left;
     align-items: left;
+    margin: 5%;
 }
-.desktopheader_right
+#desktopheader_center {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+}
+.brand
 {
     display: flex;
-    justify-content: right;
-    align-items: right;
+    align-items: center;
 }
 
 
-img /*for images*/
+.logo /*for images*/
 {
 width: 150px; /*change to percentage*/
 height: auto;
+}
+
+.image_correction{
+    display: block;
+    width: 100%;
+    height: auto;
+    opacity: 40%; 
 }
 /*For sections*/
 /*For containers*/
