@@ -165,9 +165,15 @@ footer a
 /* SMALL SCREENS */
 @media (max-width: 700px)
 {
-    .desktopheader_right {
+    .desktopheader_right
+    {
         flex-wrap: wrap;
         gap: 15px;
+    }
+    .shop_row
+    {
+        grid-template-columns: 1fr;
+    }
 }
 
 .hero_content
@@ -180,7 +186,93 @@ footer a
     align-self: auto;
 }
 
-.brand h1 {
+.brand h1 
+{
     font-size: 24px;
 }
+}
+/* SHOP SECTION */
+
+.shop_section
+{
+    width: 100%;
+    padding: 30px;
+    background-color: #222426;
+    border-radius: 10px;
+}
+
+/* SHOP ROWS */
+
+.shop_row
+{
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+/* SHOP IMAGES */
+
+.shop_image
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shop_image img
+{
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+}
+
+/* SELECTION */
+
+.shop_selection
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.shop_selection h2
+{
+    font-size: 20px;
+}
+
+/* RADIO BUTTONS */
+
+.radio_buttons
+{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.radio_buttons label
+{
+    cursor: pointer;
+}
+
+.radio_buttons input
+{
+    accent-color: var(--accent-color);
+    cursor: pointer;
+}
+
+/* DROP-DOWN MENU */
+
+.shop_selection select
+{
+    width: 100%;
+    padding: 12px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    cursor: pointer;
 }
