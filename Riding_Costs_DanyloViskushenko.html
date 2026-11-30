@@ -6,19 +6,211 @@
     <meta charset='utf-8'>
     <link rel="stylesheet" href="DanyloViskushenko.css">
   </head>
-<body>
-  <header id="desktopheader_center">
-    <h1>Kerry Moto Routes</h1>
-    <img src="rushes\logo.png" alt="logo">
-    <div>
-        <a id="desktopheader_right">
-        <nav>
-            <div class="buble">
-                <a href="index.html">Home</a>
-                <a href="Licence_DanyloViskushenko.html">Licence</a>
-                <a href="Shop_DanyloViskushenko.html">Shop</a>
-        </nav>
+<body id="top">
+<header>
+    <nav class="desktopheader_right">
+        <a href="index.html">Home</a>
+        <a href="Licence_DanyloViskushenko.html">Licence</a>
+        <a href="Riding_Costs_DanyloViskushenko.html">Riding Costs</a>
+        <a href="Shop_DanyloViskushenko.html">Shop</a>
+    </nav>
+
+    <div class="brand">
+        <img class="logo" src="rushes/logo2.png"
+             alt="Kerry Moto Routes logo">
+        <h1>Kerry Moto Routes</h1>
     </div>
-  </header>
+</header>
+
+<main>
+    <section class="image_correction">
+
+        <div class="costs_content">
+
+            <section class="costs_panel travel_costs">
+                <h2>Travel</h2>
+                <p>Plan the expenses for your motorcycle trip.</p>
+
+                <form method="post">
+
+                    <p>
+                        <label for="distance">Distance in kilometres</label><br>
+                        <input class="cost_input" type="number"
+                               id="distance" name="distance"
+                               min="0" step="1" value="150">
+                    </p>
+
+                    <p>
+                        <label for="consumption">
+                            Fuel consumption in litres per 100 km
+                        </label><br>
+                        <input class="cost_input" type="number"
+                               id="consumption" name="consumption"
+                               min="0" step="0.1" value="5">
+                    </p>
+
+                    <p>
+                        <label for="fuel_price">Fuel price per litre (&euro;)</label><br>
+                        <input class="cost_input" type="number"
+                               id="fuel_price" name="fuel_price"
+                               min="0" step="0.01" value="1.80">
+                    </p>
+
+                    <p>
+                        <label for="food_cost">Food budget (&euro;)</label><br>
+                        <input class="cost_input" type="number"
+                               id="food_cost" name="food_cost"
+                               min="0" step="0.01" value="10">
+                    </p>
+
+                    <p>
+                        <label for="other_costs">Coffee and other stops (&euro;)</label><br>
+                        <input class="cost_input" type="number"
+                               id="other_costs" name="other_costs"
+                               min="0" step="0.01" value="5">
+                    </p>
+
+                    <div class="buttons">
+                        <button type="button">Calculate travel</button>
+                        <button type="reset">Clear</button>
+                    </div>
+
+                </form>
+            </section>
+
+            <section class="costs_panel">
+                <h2>Insurance</h2>
+                <p>Use a quote from your insurer to plan your budget.</p>
+
+                <form method="post">
+
+                    <p>
+                        <label for="rider_age">Rider age</label><br>
+                        <input class="cost_input" type="number"
+                               id="rider_age" name="rider_age"
+                               min="0" step="1">
+                    </p>
+
+                    <p>
+                        <label for="engine_size">Engine size in cc</label><br>
+                        <input class="cost_input" type="number"
+                               id="engine_size" name="engine_size"
+                               min="0" step="1">
+                    </p>
+
+                    <p>
+                        <label for="riding_experience">
+                            Years of motorcycle riding experience
+                        </label><br>
+                        <input class="cost_input" type="number"
+                               id="riding_experience"
+                               name="riding_experience"
+                               min="0" step="1">
+                    </p>
+
+                    <p>
+                        <label for="cover_type">Type of cover</label><br>
+                        <select class="cost_input"
+                                id="cover_type" name="cover_type">
+                            <option value="">Choose cover</option>
+                            <option value="third_party">Third party</option>
+                            <option value="fire_theft">
+                                Third party, fire and theft
+                            </option>
+                            <option value="comprehensive">
+                                Comprehensive
+                            </option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="annual_quote">Annual insurance quote (&euro;)</label><br>
+                        <input class="cost_input" type="number"
+                               id="annual_quote" name="annual_quote"
+                               min="0" step="0.01">
+                    </p>
+
+                    <div class="buttons">
+                        <button type="button">Calculate budget</button>
+                        <button type="reset">Clear</button>
+                    </div>
+
+                </form>
+            </section>
+
+        </div>
+
+        <section class="costs_example">
+            <h2>Example costs</h2>
+
+            <p>
+                These figures are examples for practising budget calculations.
+                Replace them with the figures for your own trip and insurance quote.
+            </p>
+
+            <table class="costs_table">
+                <caption>Worked budget examples</caption>
+
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Example amount</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th colspan="2">Travel example</th>
+                    </tr>
+                    <tr>
+                        <td>Distance</td>
+                        <td>150 km</td>
+                    </tr>
+                    <tr>
+                        <td>Fuel consumption</td>
+                        <td>5 litres per 100 km</td>
+                    </tr>
+                    <tr>
+                        <td>Fuel needed</td>
+                        <td>7.5 litres</td>
+                    </tr>
+                    <tr>
+                        <td>Fuel price</td>
+                        <td>&euro;1.80 per litre</td>
+                    </tr>
+                    <tr>
+                        <td>Fuel cost</td>
+                        <td>&euro;13.50</td>
+                    </tr>
+                    <tr>
+                        <td>Food</td>
+                        <td>&euro;10.00</td>
+                    </tr>
+                    <tr>
+                        <td>Coffee and other stops</td>
+                        <td>&euro;5.00</td>
+                    </tr>
+                    <tr>
+                        <th>Total trip budget</th>
+                        <td>&euro;28.50</td>
+                    </tr>
+
+                    <tr>
+                        <th colspan="2">Insurance budget example</th>
+                    </tr>
+                    <tr>
+                        <td>Example annual premium</td>
+                        <td>&euro;1,200.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monthly amount to set aside for the annual premium</td>
+                        <td>&euro;100.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </section>
+</main>
 </body>
 </html>

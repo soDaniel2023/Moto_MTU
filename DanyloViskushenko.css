@@ -234,7 +234,6 @@ footer a
     font-family: Arial, sans-serif;
     font-size: 16px;
 }
-/* LICENCE PAGE */
 
 .licence_content
 {
@@ -299,8 +298,6 @@ footer a
     color: var(--accent-color);
 }
 
-/* FORM */
-
 .licence_details fieldset
 {
     border: 1px solid var(--accent-color);
@@ -333,4 +330,87 @@ footer a
     border: 1px solid var(--accent-color);
     font-family: Arial, sans-serif;
     font-size: 16px;
+}
+
+.costs_content
+{
+    overflow: auto;
+}
+
+.costs_panel
+{
+    float: left;
+    width: 44%;
+    padding: 2%;
+    background-color: var(--background-color);
+}
+
+.travel_costs
+{
+    margin-right: 4%;
+}
+
+.costs_panel h2,
+.costs_example h2
+{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.costs_panel p,
+.costs_example p
+{
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.costs_panel label
+{
+    line-height: 1.8;
+}
+
+.cost_input
+{
+    width: 80%;
+    padding: 10px 5%;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--accent-color);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.costs_example
+{
+    margin-top: 30px;
+    padding: 2%;
+    background-color: var(--background-color);
+}
+
+.costs_table
+{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.costs_table caption
+{
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.costs_table th,
+.costs_table td
+{
+    border: 1px solid var(--text-color);
+    padding: 12px;
+    text-align: left;
+}
+
+.costs_table th
+{
+    background-color: var(--accent-color);
+    color: var(--background-color);
 }
