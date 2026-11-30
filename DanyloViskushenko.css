@@ -65,20 +65,24 @@ header
     background-image: url("rushes/sunset2.png");
     background-position: center;
     background-repeat: no-repeat;
-    padding: 30px;
+    padding: 30px 6%;
     margin-bottom: 15px;
+    min-height: 500px;
 }
 
 .hero_content
 {
     overflow: auto;
+    min-height: 440px;
 }
 
 .desktopheader_left
 {
     float: left;
-    width: 38%;
+    width: 30%;
+    padding: 2%;
     margin-right: 3%;
+    background-color: var(--background-color);
 }
 
 .desktopheader_left h3
@@ -106,7 +110,7 @@ header
     margin-right: 15px;
     margin-bottom: 15px;
     background-color: var(--accent-color);
-    color: var(--text-color);
+    color: var(--background-color);
     text-decoration: none;
     border: none;
     font-family: Arial, sans-serif;
@@ -115,26 +119,32 @@ header
 .desktopheader_center
 {
     float: left;
-    width: 18%;
+    width: 30%;
     margin-right: 3%;
+    text-align: center;
 }
 
 .desktopheader_center img
 {
-    width: 100%;
+    width: auto;
     height: auto;
+    max-width: 100%;
+    max-height: 360px;
 }
 
 .hero_right
 {
     float: left;
-    width: 38%;
+    width: 30%;
+    text-align: center;
 }
 
 .hero_right img
 {
-    width: 100%;
+    width: auto;
     height: auto;
+    max-width: 100%;
+    max-height: 360px;
 }
 
 footer
@@ -153,9 +163,10 @@ footer a
 
 .shop_section
 {
-    padding: 30px;
-    background-color: #222426;
+    width: 100%;
+    padding: 0;
 }
+
 
 .shop_row
 {
@@ -166,40 +177,51 @@ footer a
 .shop_image
 {
     float: left;
-    width: 38%;
+    width: 32%;
     text-align: center;
 }
 
 .shop_image img
 {
-    width: 100%;
+    width: auto;
     height: auto;
+    max-width: 100%;
+    max-height: 280px;
 }
 
 .shop_selection
 {
     float: left;
-    width: 18%;
-    margin-left: 3%;
-    margin-right: 3%;
+    width: 26%;
+    padding: 2%;
+    margin: 20px 3%;
+    background-color: var(--background-color);
     text-align: center;
 }
 
 .shop_selection h2
 {
-    font-size: 20px;
+    font-size: 22px;
+    line-height: 1.3;
     margin-bottom: 20px;
 }
 
 .radio_buttons
 {
     text-align: center;
-    margin-bottom: 20px;
 }
 
 .radio_buttons label
 {
+    font-size: 16px;
+    line-height: 2;
     margin-right: 10px;
+}
+
+.radio_buttons input
+{
+    margin-right: 5px;
+    vertical-align: middle;
 }
 
 .shop_selection select
@@ -209,4 +231,106 @@ footer a
     background-color: var(--background-color);
     color: var(--text-color);
     border: 1px solid var(--accent-color);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+/* LICENCE PAGE */
+
+.licence_content
+{
+    overflow: auto;
+}
+
+.licence_steps
+{
+    float: left;
+    width: 52%;
+    padding: 2%;
+    margin-right: 4%;
+    background-color: var(--background-color);
+    line-height: 1.6;
+}
+
+.licence_details
+{
+    float: left;
+    width: 36%;
+    padding: 2%;
+    background-color: var(--background-color);
+}
+
+.licence_steps h2,
+.licence_details h2
+{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.licence_steps h3
+{
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.licence_steps p
+{
+    margin-bottom: 20px;
+}
+
+.licence_steps ol,
+.licence_steps ul
+{
+    margin-left: 25px;
+}
+
+.licence_steps li
+{
+    margin-bottom: 12px;
+}
+
+.licence_steps li ul
+{
+    margin-top: 10px;
+}
+
+.licence_steps a
+{
+    color: var(--accent-color);
+}
+
+/* FORM */
+
+.licence_details fieldset
+{
+    border: 1px solid var(--accent-color);
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.licence_details legend
+{
+    padding: 0 5px;
+    font-weight: bold;
+}
+
+.licence_details p
+{
+    margin-bottom: 15px;
+}
+
+.licence_details label
+{
+    line-height: 1.8;
+}
+
+.licence_input
+{
+    width: 80%;
+    padding: 10px 5%;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--accent-color);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
 }

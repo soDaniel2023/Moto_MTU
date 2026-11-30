@@ -10,6 +10,7 @@
 <body id="top">
 <header>
     <nav class="desktopheader_right">
+        <a href="index.html">Home</a>
         <a href="Licence_DanyloViskushenko.html">Licence</a>
         <a href="Riding_Costs_DanyloViskushenko.html">Riding Costs</a>
         <a href="Shop_DanyloViskushenko.html">Shop</a>
@@ -23,29 +24,207 @@
 
 <main>
     <section class="image_correction">
+        <div class="licence_content">
 
-        <div class="hero_content">
-                <div class="desktopheader_left">
-                    <h3>Do you have everything to ride?</h3>
-                    <p>Find your motorcycle and riding equipment.</p>
+            <div class="licence_steps">
+                <h2>Getting your motorcycle licence</h2>
+
+                <p>
+                    These steps introduce the process for someone
+                    getting their first motorcycle licence in Ireland.
+                </p>
+
+                <ol>
+                    <li>
+                        Choose your licence category.
+                        <ul>
+                            <li>Check the minimum age requirements.</li>
+                            <li>Check which motorcycles the category covers.</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Pass the motorcycle theory test.
+                        <ul>
+                            <li>Study the Rules of the Road.</li>
+                            <li>Prepare for the motorcycle theory questions.</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Apply for your learner permit.
+                        <ul>
+                            <li>Check the documents required by NDLS.</li>
+                            <li>Apply for the appropriate motorcycle category.</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Complete Initial Basic Training.
+                        <ul>
+                            <li>Find an approved IBT instructor.</li>
+                            <li>Complete the training for your category.</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Prepare for and pass the motorcycle driving test.
+                        <ul>
+                            <li>Build up your riding experience.</li>
+                            <li>Check the RSA test eligibility requirements.</li>
+                        </ul>
+                    </li>
+
+                    <li>Apply for your full motorcycle licence.</li>
+                </ol>
+
+                <h3>Before your first ride</h3>
+
+                <ul>
+                    <li>
+                        Prepare your motorcycle.
+                        <ul>
+                            <li>Check its mechanical condition.</li>
+                            <li>Arrange insurance and motor tax.</li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        Prepare your riding equipment.
+                        <ul>
+                            <li>Helmet and gloves.</li>
+                            <li>Protective jacket, trousers and boots.</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <p>
+                    <a href="Riding_Costs_DanyloViskushenko.html">
+                        Plan your riding costs
+                    </a>
+                </p>
+
+                <p>
+                    Check the full requirements on the
+                    <a href="https://www.rsa.ie/services/learner-drivers/faq/faqs-for-motorcycle-learner-drivers">
+                        RSA motorcycle guidance page
+                    </a>.
+                </p>
             </div>
 
-            <div class="desktopheader_center">
-                <img src="rushes/moto2.png" alt="Motorcycle">
+            <div class="licence_details">
+                <h2>Details</h2>
+
+                <form method="post">
+
+                    <fieldset>
+                        <legend>Rider details</legend>
+
+                        <p>
+                            <label for="rider_name">Name</label><br>
+                            <input class="licence_input" type="text"
+                                   id="rider_name" name="rider_name"
+                                   maxlength="40">
+                        </p>
+
+                        <p>
+                            <label for="rider_email">Email</label><br>
+                            <input class="licence_input" type="email"
+                                   id="rider_email" name="rider_email">
+                        </p>
+
+                        <p>
+                            <label for="rider_password">Password</label><br>
+                            <input class="licence_input" type="password"
+                                   id="rider_password" name="rider_password">
+                        </p>
+
+                        <p>
+                            <label for="licence_category">
+                                Licence category
+                            </label><br>
+
+                            <select class="licence_input"
+                                    id="licence_category"
+                                    name="licence_category">
+                                <option value="">Choose a category</option>
+                                <option value="AM">AM</option>
+                                <option value="A1">A1</option>
+                                <option value="A2">A2</option>
+                                <option value="A">A</option>
+                            </select>
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Riding experience</legend>
+
+                        <p>
+                            <input type="radio" id="new_rider"
+                                   name="experience" value="new">
+                            <label for="new_rider">New rider</label>
+                        </p>
+
+                        <p>
+                            <input type="radio" id="returning_rider"
+                                   name="experience" value="returning">
+                            <label for="returning_rider">
+                                Returning rider
+                            </label>
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Equipment checklist</legend>
+
+                        <p>
+                            <input type="checkbox" id="helmet"
+                                   name="equipment" value="helmet">
+                            <label for="helmet">Helmet</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox" id="jacket"
+                                   name="equipment" value="jacket">
+                            <label for="jacket">Protective jacket</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox" id="gloves"
+                                   name="equipment" value="gloves">
+                            <label for="gloves">Gloves</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox" id="trousers"
+                                   name="equipment" value="trousers">
+                            <label for="trousers">Protective trousers</label>
+                        </p>
+
+                        <p>
+                            <input type="checkbox" id="boots"
+                                   name="equipment" value="boots">
+                            <label for="boots">Riding boots</label>
+                        </p>
+                    </fieldset>
+
+                    <p>
+                        <label for="rider_notes">Questions or notes</label><br>
+                        <textarea class="licence_input"
+                                  id="rider_notes" name="rider_notes"
+                                  rows="4" cols="20"></textarea>
+                    </p>
+
+                    <div class="buttons">
+                        <button type="button">Sign up</button>
+                        <button type="button">Log in</button>
+                        <button type="reset">Clear</button>
+                    </div>
+
+                </form>
             </div>
 
-            <div class="hero_right">
-                <img src="rushes/eqip2.png" alt="Equipment">
-            </div>
         </div>
-
-    </section>
-        <section class="image_correction">
-
-        <div class="hero_content">
-            
-        </div>
-
     </section>
 </main>
 
