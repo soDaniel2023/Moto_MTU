@@ -9,7 +9,6 @@
 {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body
@@ -20,259 +19,194 @@ body
     margin: 2%;
 }
 
-/* HEADER */
-header 
+header
 {
-    display: flex;
-    flex-direction: column;
     padding: 15px;
 }
 
 .desktopheader_right
 {
-    display: flex;
-    justify-content: flex-end;
-    gap: 30px;
+    text-align: right;
 }
 
 .desktopheader_right a
 {
+    margin-left: 30px;
     color: var(--text-color);
     text-decoration: none;
 }
 
 .brand
 {
-    display: flex;
-    align-items: center;
-    gap: 20px;
     margin-top: 30px;
+    overflow: auto;
+}
+
+.brand .logo
+{
+    float: left;
+    margin-right: 20px;
+}
+
+.brand h1
+{
+    font-size: 24px;
+    line-height: 150px;
 }
 
 .logo
 {
- width: 150px;
- height: auto;
+    width: 150px;
+    height: auto;
 }
 
-/* MAIN BACKGROUND */
 .image_correction
 {
-    background: url("rushes/sunset2.png") center / cover no-repeat;
-    width: 100%;
-    min-height: 500px;
+    background-image: url("rushes/sunset2.png");
+    background-position: center;
+    background-repeat: no-repeat;
     padding: 30px;
     margin-bottom: 15px;
 }
 
-/* THREE COLUMNS */
 .hero_content
 {
-    display: grid;
-    grid-template-columns: 2fr 1fr 2fr;
-    gap: 30px;
-    align-items: center;
-    min-height: 440px;
+    overflow: auto;
 }
 
-/* LEFT SIDE */
 .desktopheader_left
 {
-    display: flex;
-    flex-direction: column;
-    align-self: start;
-    gap: 20px;
+    float: left;
+    width: 38%;
+    margin-right: 3%;
 }
 
 .desktopheader_left h3
 {
     font-size: 32px;
+    margin-bottom: 20px;
 }
 
 .desktopheader_left p
 {
     font-size: 18px;
+    margin-bottom: 20px;
 }
 
 .buttons
 {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
+    overflow: auto;
 }
 
-.buttons a
-{
-    display: inline-block;
-    padding: 12px 20px;
-    background-color: #FF5500;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-}
-
+.buttons a,
 .buttons button
 {
+    float: left;
     padding: 12px 20px;
+    margin-right: 15px;
+    margin-bottom: 15px;
     background-color: var(--accent-color);
     color: var(--text-color);
+    text-decoration: none;
     border: none;
-    border-radius: 5px;
-    cursor: pointer;
+    font-family: Arial, sans-serif;
 }
-/* MIDDLE IMAGE */
 
 .desktopheader_center
 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    float: left;
+    width: 18%;
+    margin-right: 3%;
 }
+
 .desktopheader_center img
 {
     width: 100%;
     height: auto;
 }
 
-/* RIGHT IMAGE */
 .hero_right
 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    float: left;
+    width: 38%;
 }
+
 .hero_right img
 {
     width: 100%;
     height: auto;
 }
 
-/* FOOTER */
 footer
 {
-    display: flex;
-    justify-content: flex-end;
-    gap: 25px;
+    clear: both;
+    text-align: right;
     padding: 20px;
 }
 
 footer a
 {
+    margin-left: 25px;
     color: var(--text-color);
     text-decoration: none;
 }
 
-/* SMALL SCREENS */
-@media (max-width: 700px)
-{
-    .desktopheader_right
-    {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-    .shop_row
-    {
-        grid-template-columns: 1fr;
-    }
-}
-
-.hero_content
-{
-    grid-template-columns: 1fr;
-}
-
-.desktopheader_left
-{
-    align-self: auto;
-}
-
-.brand h1 
-{
-    font-size: 24px;
-}
-}
-/* SHOP SECTION */
-
 .shop_section
 {
-    width: 100%;
     padding: 30px;
     background-color: #222426;
-    border-radius: 10px;
 }
-
-/* SHOP ROWS */
 
 .shop_row
 {
-    display: grid;
-    grid-template-columns: 2fr 1fr 2fr;
-    align-items: center;
-    gap: 30px;
+    overflow: auto;
     margin-bottom: 30px;
 }
 
-/* SHOP IMAGES */
-
 .shop_image
 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    float: left;
+    width: 38%;
+    text-align: center;
 }
 
 .shop_image img
 {
     width: 100%;
-    max-height: 250px;
-    object-fit: contain;
+    height: auto;
 }
-
-/* SELECTION */
 
 .shop_selection
 {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    float: left;
+    width: 18%;
+    margin-left: 3%;
+    margin-right: 3%;
     text-align: center;
-    gap: 20px;
 }
 
 .shop_selection h2
 {
     font-size: 20px;
+    margin-bottom: 20px;
 }
-
-/* RADIO BUTTONS */
 
 .radio_buttons
 {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
+    text-align: center;
+    margin-bottom: 20px;
 }
 
 .radio_buttons label
 {
-    cursor: pointer;
+    margin-right: 10px;
 }
-
-.radio_buttons input
-{
-    accent-color: var(--accent-color);
-    cursor: pointer;
-}
-
-/* DROP-DOWN MENU */
 
 .shop_selection select
 {
-    width: 100%;
-    padding: 12px;
+    width: 80%;
+    padding: 12px 5%;
     background-color: var(--background-color);
     color: var(--text-color);
     border: 1px solid var(--accent-color);
-    border-radius: 5px;
-    cursor: pointer;
 }
