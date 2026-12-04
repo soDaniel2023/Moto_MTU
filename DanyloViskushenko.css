@@ -99,7 +99,7 @@ header
     background-color: var(--background-color);
 }
 
-.desktopheader_left h3
+.desktopheader_left h2
 {
     font-size: 32px;
     margin-bottom: 20px;
