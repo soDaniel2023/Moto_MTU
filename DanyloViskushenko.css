@@ -1,6 +1,6 @@
 /* Website URL: https://sodaniel2023.github.io/Moto_MTU/ */
 
-:root
+:root   
 {
     --background-color: #181A1B;
     --text-color: #FFFFFF;
@@ -114,6 +114,11 @@ header
 .buttons
 {
     overflow: auto;
+}
+.midbuttons
+{
+    text-align: center;
+    margin-top: 20px;
 }
 
 .buttons a,
