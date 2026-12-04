@@ -11,6 +11,17 @@
     padding: 0;
 }
 
+.h1_biger
+{
+    font-size: 50px;
+}
+
+.h2_biger
+{
+    font-size: 40px;
+    text-wrap: nowrap;
+}
+
 body
 {
     background-color: var(--background-color);
@@ -48,11 +59,11 @@ header
     margin-right: 20px;
 }
 
-.brand h1
+/*.brand h1
 {
     font-size: 24px;
     line-height: 150px;
-}
+}*/
 
 .logo
 {
@@ -178,7 +189,7 @@ footer a
 .shop_image
 {
     float: left;
-    width: 40%;
+    width: 36%;
     text-align: center;
 }
 
