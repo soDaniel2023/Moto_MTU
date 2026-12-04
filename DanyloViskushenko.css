@@ -221,6 +221,7 @@ footer a
 .radio_buttons
 {
     text-align: center;
+    text-wrap: nowrap;
 }
 
 .radio_buttons label
