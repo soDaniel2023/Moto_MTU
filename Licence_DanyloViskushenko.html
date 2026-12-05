@@ -142,7 +142,7 @@
                         </p>
 
                         <p>
-                            <label for="rider_password">Password</label><br>
+                            <label for="rider_password">Password (example only)</label><br>
                             <input class="licence_input" type="password"
                                    id="rider_password" name="rider_password">
                         </p>
@@ -156,10 +156,14 @@
                                     id="licence_category"
                                     name="licence_category">
                                 <option value="">Choose a category</option>
-                                <option value="AM">AM</option>
-                                <option value="A1">A1</option>
-                                <option value="A2">A2</option>
-                                <option value="A">A</option>
+                                <optgroup label="AM category">
+                                    <option value="AM">AM</option>
+                                </optgroup>
+                                <optgroup label="A categories">
+                                    <option value="A1">A1</option>
+                                    <option value="A2">A2</option>
+                                    <option value="A">A</option>
+                                </optgroup>
                             </select>
                         </p>
                     </fieldset>
@@ -222,6 +226,14 @@
                                   id="rider_notes" name="rider_notes"
                                   rows="4" cols="20"></textarea>
                     </p>
+
+                    <p>
+                        <label for="rider_file">Sample file (optional)</label><br>
+                        <input class="licence_input" type="file"
+                               id="rider_file" name="rider_file">
+                    </p>
+
+                    <p>Attach files manually to the email if needed.</p>
 
                     <div class="buttons">
                         <button type="submit">Send details</button>
