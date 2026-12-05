@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- References and development assistance: Sources_and_Notes.txt -->
 <html lang="en">
 
   <head>
@@ -147,25 +148,26 @@
                                    id="rider_password" name="rider_password">
                         </p>
 
-                        <p>
+                        <div class="licence_field">
                             <label for="licence_category">
                                 Licence category
                             </label><br>
 
-                            <select class="licence_input"
-                                    id="licence_category"
-                                    name="licence_category">
-                                <option value="">Choose a category</option>
-                                <optgroup label="AM category">
-                                    <option value="AM">AM</option>
-                                </optgroup>
-                                <optgroup label="A categories">
-                                    <option value="A1">A1</option>
-                                    <option value="A2">A2</option>
-                                    <option value="A">A</option>
-                                </optgroup>
-                            </select>
-                        </p>
+                            <div class="licence_input select_field">
+                                <select id="licence_category"
+                                        name="licence_category">
+                                    <option value="">Choose a category</option>
+                                    <optgroup label="AM category">
+                                        <option value="AM">AM</option>
+                                    </optgroup>
+                                    <optgroup label="A categories">
+                                        <option value="A1">A1</option>
+                                        <option value="A2">A2</option>
+                                        <option value="A">A</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                        </div>
                     </fieldset>
 
                     <fieldset>

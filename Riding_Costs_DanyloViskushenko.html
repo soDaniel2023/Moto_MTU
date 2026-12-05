@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- References and development assistance: Sources_and_Notes.txt -->
 <html lang="en">
 
   <head>
@@ -109,20 +110,21 @@
                                min="0" step="1">
                     </p>
 
-                    <p>
+                    <div class="cost_field">
                         <label for="cover_type">Type of cover</label><br>
-                        <select class="cost_input"
-                                id="cover_type" name="cover_type">
-                            <option value="">Choose cover</option>
-                            <option value="third_party">Third party</option>
-                            <option value="fire_theft">
-                                Third party, fire and theft
-                            </option>
-                            <option value="comprehensive">
-                                Comprehensive
-                            </option>
-                        </select>
-                    </p>
+                        <div class="cost_input select_field">
+                            <select id="cover_type" name="cover_type">
+                                <option value="">Choose cover</option>
+                                <option value="third_party">Third party</option>
+                                <option value="fire_theft">
+                                    Third party, fire and theft
+                                </option>
+                                <option value="comprehensive">
+                                    Comprehensive
+                                </option>
+                            </select>
+                        </div>
+                    </div>
 
                     <p>
                         <label for="annual_quote">Annual insurance quote (&euro;)</label><br>
